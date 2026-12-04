@@ -1,43 +1,43 @@
 {
-  "generated_at": "2026-12-03T23:25:54.297438",
-  "week_range": "2026-11-27 ~ 2026-12-03",
+  "generated_at": "2026-12-04T12:40:57.708866",
+  "week_range": "2026-11-28 ~ 2026-12-04",
   "days_collected": 7,
-  "total_projects": 16,
-  "total_stars_today": 66733,
+  "total_projects": 25,
+  "total_stars_today": 58336,
   "top_languages": [
     [
       "Python",
-      49
+      43
     ],
     [
       "TypeScript",
-      28
+      29
     ],
     [
       "Shell",
-      14
-    ],
-    [
-      "C",
-      7
+      13
     ],
     [
       "C++",
       7
+    ],
+    [
+      "C",
+      6
     ]
   ],
   "trending_topics": [],
   "top_picks": [
     {
-      "rank": 1,
-      "name": "Claude-BugHunter",
-      "owner": "elementalsouls",
-      "url": "https://github.com/elementalsouls/Claude-BugHunter",
-      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
-      "stars": 24961,
-      "forks": 2526,
-      "stars_today": 1597,
-      "language": "Python",
+      "rank": 5,
+      "name": "plugins",
+      "owner": "cursor",
+      "url": "https://github.com/cursor/plugins",
+      "description": "Cursor plugin specification and official plugins",
+      "stars": 20048,
+      "forks": 2241,
+      "stars_today": 243,
+      "language": "TypeScript",
       "topics": [],
       "summary": {
         "what": "开发了一个功能完善的开源工具或框架，解决特定领域的技术问题。",
@@ -45,6 +45,24 @@
         "scene": "通用软件开发、技术原型验证、生产环境部署。"
       },
       "appear_days": 7
+    },
+    {
+      "rank": 1,
+      "name": "Claude-BugHunter",
+      "owner": "elementalsouls",
+      "url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+      "stars": 26360,
+      "forks": 2697,
+      "stars_today": 1608,
+      "language": "Python",
+      "topics": [],
+      "summary": {
+        "what": "开发了一个功能完善的开源工具或框架，解决特定领域的技术问题。",
+        "purpose": "为开发者社区提供开箱即用的解决方案，减少重复造轮子。",
+        "scene": "通用软件开发、技术原型验证、生产环境部署。"
+      },
+      "appear_days": 6
     },
     {
       "rank": 2,
@@ -52,9 +70,9 @@
       "owner": "obra",
       "url": "https://github.com/obra/superpowers",
       "description": "An agentic skills framework & software development methodology that works.",
-      "stars": 327684,
-      "forks": 29073,
-      "stars_today": 854,
+      "stars": 328479,
+      "forks": 29195,
+      "stars_today": 922,
       "language": "Shell",
       "topics": [],
       "summary": {
@@ -62,7 +80,7 @@
         "purpose": "为开发者社区提供开箱即用的解决方案，减少重复造轮子。",
         "scene": "通用软件开发、技术原型验证、生产环境部署。"
       },
-      "appear_days": 7
+      "appear_days": 6
     },
     {
       "rank": 3,
@@ -70,9 +88,9 @@
       "owner": "HKUDS",
       "url": "https://github.com/HKUDS/CLI-Anything",
       "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub:https://clianything.cc/",
-      "stars": 66531,
-      "forks": 6065,
-      "stars_today": 746,
+      "stars": 67106,
+      "forks": 6173,
+      "stars_today": 666,
       "language": "Python",
       "topics": [],
       "summary": {
@@ -80,7 +98,7 @@
         "purpose": "为开发者社区提供开箱即用的解决方案，减少重复造轮子。",
         "scene": "通用软件开发、技术原型验证、生产环境部署。"
       },
-      "appear_days": 7
+      "appear_days": 6
     },
     {
       "rank": 4,
@@ -88,9 +106,9 @@
       "owner": "jingyaogong",
       "url": "https://github.com/jingyaogong/minimind",
       "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
-      "stars": 71841,
-      "forks": 9329,
-      "stars_today": 702,
+      "stars": 72300,
+      "forks": 9456,
+      "stars_today": 660,
       "language": "Python",
       "topics": [],
       "summary": {
@@ -98,25 +116,7 @@
         "purpose": "为开发者社区提供开箱即用的解决方案，减少重复造轮子。",
         "scene": "通用软件开发、技术原型验证、生产环境部署。"
       },
-      "appear_days": 7
-    },
-    {
-      "rank": 5,
-      "name": "plugins",
-      "owner": "cursor",
-      "url": "https://github.com/cursor/plugins",
-      "description": "Cursor plugin specification and official plugins",
-      "stars": 19839,
-      "forks": 2150,
-      "stars_today": 270,
-      "language": "TypeScript",
-      "topics": [],
-      "summary": {
-        "what": "开发了一个功能完善的开源工具或框架，解决特定领域的技术问题。",
-        "purpose": "为开发者社区提供开箱即用的解决方案，减少重复造轮子。",
-        "scene": "通用软件开发、技术原型验证、生产环境部署。"
-      },
-      "appear_days": 7
+      "appear_days": 6
     },
     {
       "rank": 6,
@@ -124,9 +124,9 @@
       "owner": "firecrawl",
       "url": "https://github.com/firecrawl/firecrawl",
       "description": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
-      "stars": 211135,
-      "forks": 11065,
-      "stars_today": 1046,
+      "stars": 211817,
+      "forks": 11151,
+      "stars_today": 822,
       "language": "TypeScript",
       "topics": [],
       "summary": {
@@ -134,7 +134,7 @@
         "purpose": "为开发者社区提供开箱即用的解决方案，减少重复造轮子。",
         "scene": "通用软件开发、技术原型验证、生产环境部署。"
       },
-      "appear_days": 7
+      "appear_days": 6
     },
     {
       "rank": 7,
@@ -142,9 +142,9 @@
       "owner": "nginx",
       "url": "https://github.com/nginx/nginx",
       "description": "The official NGINX Open Source repository.",
-      "stars": 33559,
-      "forks": 8431,
-      "stars_today": 150,
+      "stars": 33691,
+      "forks": 8485,
+      "stars_today": 146,
       "language": "C",
       "topics": [],
       "summary": {
@@ -152,7 +152,7 @@
         "purpose": "为开发者社区提供开箱即用的解决方案，减少重复造轮子。",
         "scene": "通用软件开发、技术原型验证、生产环境部署。"
       },
-      "appear_days": 7
+      "appear_days": 6
     },
     {
       "rank": 8,
@@ -160,9 +160,9 @@
       "owner": "openvinotoolkit",
       "url": "https://github.com/openvinotoolkit/openvino",
       "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
-      "stars": 12850,
-      "forks": 3741,
-      "stars_today": 176,
+      "stars": 12973,
+      "forks": 3813,
+      "stars_today": 151,
       "language": "C++",
       "topics": [],
       "summary": {
@@ -170,7 +170,7 @@
         "purpose": "为开发者社区提供开箱即用的解决方案，减少重复造轮子。",
         "scene": "通用软件开发、技术原型验证、生产环境部署。"
       },
-      "appear_days": 7
+      "appear_days": 6
     },
     {
       "rank": 9,
@@ -178,9 +178,9 @@
       "owner": "cathrynlavery",
       "url": "https://github.com/cathrynlavery/diagram-design",
       "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
-      "stars": 74035,
-      "forks": 4946,
-      "stars_today": 955,
+      "stars": 74549,
+      "forks": 5031,
+      "stars_today": 725,
       "language": "HTML",
       "topics": [],
       "summary": {
@@ -188,7 +188,7 @@
         "purpose": "为开发者社区提供开箱即用的解决方案，减少重复造轮子。",
         "scene": "通用软件开发、技术原型验证、生产环境部署。"
       },
-      "appear_days": 7
+      "appear_days": 6
     },
     {
       "rank": 10,
@@ -196,9 +196,9 @@
       "owner": "mvanhorn",
       "url": "https://github.com/mvanhorn/last30days-skill",
       "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
-      "stars": 75933,
-      "forks": 6699,
-      "stars_today": 759,
+      "stars": 76458,
+      "forks": 6800,
+      "stars_today": 675,
       "language": "Python",
       "topics": [],
       "summary": {
@@ -206,12 +206,12 @@
         "purpose": "为开发者社区提供开箱即用的解决方案，减少重复造轮子。",
         "scene": "通用软件开发、技术原型验证、生产环境部署。"
       },
-      "appear_days": 7
+      "appear_days": 6
     }
   ],
   "insights": {
     "hot_direction": "本周共追踪 10 个热门项目，持续关注开源生态动态。",
     "language_trend": "主要语言：Python、TypeScript、Shell。",
-    "notable_projects": "elementalsouls/Claude-BugHunter、obra/superpowers、HKUDS/CLI-Anything"
+    "notable_projects": "cursor/plugins、elementalsouls/Claude-BugHunter、obra/superpowers"
   }
 }
