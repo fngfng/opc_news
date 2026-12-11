@@ -1,79 +1,43 @@
 {
-  "generated_at": "2026-12-10T12:42:06.049605",
-  "week_range": "2026-12-04 ~ 2026-12-10",
+  "generated_at": "2026-12-11T13:23:18.042353",
+  "week_range": "2026-12-05 ~ 2026-12-11",
   "days_collected": 7,
-  "total_projects": 49,
-  "total_stars_today": 50141,
+  "total_projects": 56,
+  "total_stars_today": 56803,
   "top_languages": [
     [
-      "TypeScript",
-      28
+      "Python",
+      29
     ],
     [
-      "Python",
+      "TypeScript",
       25
     ],
     [
       "C++",
-      13
-    ],
-    [
-      "Go",
-      7
+      12
     ],
     [
       "JavaScript",
-      6
+      9
+    ],
+    [
+      "Go",
+      8
     ]
   ],
   "trending_topics": [],
   "top_picks": [
     {
-      "rank": 9,
+      "rank": 10,
       "name": "chrome-devtools-mcp",
       "owner": "ChromeDevTools",
       "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
       "description": "Chrome DevTools for coding agents",
-      "stars": 60454,
-      "forks": 4861,
-      "stars_today": 156,
+      "stars": 60686,
+      "forks": 4920,
+      "stars_today": 158,
       "language": "TypeScript",
-      "topics": [],
-      "summary": {
-        "what": "开发了一个功能完善的开源工具或框架，解决特定领域的技术问题。",
-        "purpose": "为开发者社区提供开箱即用的解决方案，减少重复造轮子。",
-        "scene": "通用软件开发、技术原型验证、生产环境部署。"
-      },
-      "appear_days": 6
-    },
-    {
-      "rank": 3,
-      "name": "openui",
-      "owner": "thesysdev",
-      "url": "https://github.com/thesysdev/openui",
-      "description": "The Open Standard for Generative UI",
-      "stars": 16744,
-      "forks": 1150,
-      "stars_today": 222,
-      "language": "TypeScript",
-      "topics": [],
-      "summary": {
-        "what": "开发了一个功能完善的开源工具或框架，解决特定领域的技术问题。",
-        "purpose": "为开发者社区提供开箱即用的解决方案，减少重复造轮子。",
-        "scene": "通用软件开发、技术原型验证、生产环境部署。"
-      },
-      "appear_days": 6
-    },
-    {
-      "rank": 2,
-      "name": "bitcoin",
-      "owner": "bitcoin",
-      "url": "https://github.com/bitcoin/bitcoin",
-      "description": "Bitcoin Core integration/staging tree",
-      "stars": 90873,
-      "forks": 39476,
-      "stars_today": 47,
-      "language": "C++",
       "topics": [],
       "summary": {
         "what": "开发了一个功能完善的开源工具或框架，解决特定领域的技术问题。",
@@ -83,14 +47,14 @@
       "appear_days": 5
     },
     {
-      "rank": 7,
-      "name": "infisical",
-      "owner": "Infisical",
-      "url": "https://github.com/Infisical/infisical",
-      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
-      "stars": 31107,
-      "forks": 2523,
-      "stars_today": 102,
+      "rank": 3,
+      "name": "openui",
+      "owner": "thesysdev",
+      "url": "https://github.com/thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
+      "stars": 17394,
+      "forks": 1208,
+      "stars_today": 231,
       "language": "TypeScript",
       "topics": [],
       "summary": {
@@ -137,15 +101,33 @@
       "appear_days": 4
     },
     {
-      "rank": 4,
-      "name": "openworker",
-      "owner": "andrewyng",
-      "url": "https://github.com/andrewyng/openworker",
-      "description": "",
-      "stars": 20191,
-      "forks": 2904,
-      "stars_today": 291,
-      "language": "Python",
+      "rank": 2,
+      "name": "bitcoin",
+      "owner": "bitcoin",
+      "url": "https://github.com/bitcoin/bitcoin",
+      "description": "Bitcoin Core integration/staging tree",
+      "stars": 91096,
+      "forks": 39543,
+      "stars_today": 49,
+      "language": "C++",
+      "topics": [],
+      "summary": {
+        "what": "开发了一个功能完善的开源工具或框架，解决特定领域的技术问题。",
+        "purpose": "为开发者社区提供开箱即用的解决方案，减少重复造轮子。",
+        "scene": "通用软件开发、技术原型验证、生产环境部署。"
+      },
+      "appear_days": 4
+    },
+    {
+      "rank": 8,
+      "name": "infisical",
+      "owner": "Infisical",
+      "url": "https://github.com/Infisical/infisical",
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "stars": 31463,
+      "forks": 2582,
+      "stars_today": 66,
+      "language": "TypeScript",
       "topics": [],
       "summary": {
         "what": "开发了一个功能完善的开源工具或框架，解决特定领域的技术问题。",
@@ -207,11 +189,29 @@
         "scene": "通用软件开发、技术原型验证、生产环境部署。"
       },
       "appear_days": 3
+    },
+    {
+      "rank": 4,
+      "name": "openworker",
+      "owner": "andrewyng",
+      "url": "https://github.com/andrewyng/openworker",
+      "description": "",
+      "stars": 20505,
+      "forks": 2964,
+      "stars_today": 297,
+      "language": "Python",
+      "topics": [],
+      "summary": {
+        "what": "开发了一个功能完善的开源工具或框架，解决特定领域的技术问题。",
+        "purpose": "为开发者社区提供开箱即用的解决方案，减少重复造轮子。",
+        "scene": "通用软件开发、技术原型验证、生产环境部署。"
+      },
+      "appear_days": 3
     }
   ],
   "insights": {
     "hot_direction": "本周共追踪 10 个热门项目，持续关注开源生态动态。",
-    "language_trend": "主要语言：TypeScript、Python、C++。",
-    "notable_projects": "ChromeDevTools/chrome-devtools-mcp、thesysdev/openui、bitcoin/bitcoin"
+    "language_trend": "主要语言：Python、TypeScript、C++。",
+    "notable_projects": "ChromeDevTools/chrome-devtools-mcp、thesysdev/openui、BitterSecurity/Decepticon"
   }
 }
