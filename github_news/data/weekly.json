@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-11T13:23:18.042353",
-  "week_range": "2026-12-05 ~ 2026-12-11",
+  "generated_at": "2026-12-12T13:27:43.524648",
+  "week_range": "2026-12-06 ~ 2026-12-12",
   "days_collected": 7,
   "total_projects": 56,
-  "total_stars_today": 56803,
+  "total_stars_today": 64674,
   "top_languages": [
     [
       "Python",
@@ -11,32 +11,32 @@
     ],
     [
       "TypeScript",
-      25
-    ],
-    [
-      "C++",
-      12
+      23
     ],
     [
       "JavaScript",
-      9
+      12
+    ],
+    [
+      "C++",
+      11
     ],
     [
       "Go",
-      8
+      10
     ]
   ],
   "trending_topics": [],
   "top_picks": [
     {
-      "rank": 10,
+      "rank": 12,
       "name": "chrome-devtools-mcp",
       "owner": "ChromeDevTools",
       "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
       "description": "Chrome DevTools for coding agents",
-      "stars": 60686,
-      "forks": 4920,
-      "stars_today": 158,
+      "stars": 61063,
+      "forks": 5050,
+      "stars_today": 345,
       "language": "TypeScript",
       "topics": [],
       "summary": {
@@ -44,36 +44,18 @@
         "purpose": "为开发者社区提供开箱即用的解决方案，减少重复造轮子。",
         "scene": "通用软件开发、技术原型验证、生产环境部署。"
       },
-      "appear_days": 5
+      "appear_days": 4
     },
     {
-      "rank": 3,
+      "rank": 9,
       "name": "openui",
       "owner": "thesysdev",
       "url": "https://github.com/thesysdev/openui",
       "description": "The Open Standard for Generative UI",
-      "stars": 17394,
-      "forks": 1208,
-      "stars_today": 231,
+      "stars": 18416,
+      "forks": 1347,
+      "stars_today": 964,
       "language": "TypeScript",
-      "topics": [],
-      "summary": {
-        "what": "开发了一个功能完善的开源工具或框架，解决特定领域的技术问题。",
-        "purpose": "为开发者社区提供开箱即用的解决方案，减少重复造轮子。",
-        "scene": "通用软件开发、技术原型验证、生产环境部署。"
-      },
-      "appear_days": 5
-    },
-    {
-      "rank": 7,
-      "name": "Decepticon",
-      "owner": "BitterSecurity",
-      "url": "https://github.com/BitterSecurity/Decepticon",
-      "description": "Autonomous Hacking Agent for Red Team",
-      "stars": 7290,
-      "forks": 1467,
-      "stars_today": 28,
-      "language": "Python",
       "topics": [],
       "summary": {
         "what": "开发了一个功能完善的开源工具或框架，解决特定领域的技术问题。",
@@ -101,32 +83,68 @@
       "appear_days": 4
     },
     {
-      "rank": 2,
-      "name": "bitcoin",
-      "owner": "bitcoin",
-      "url": "https://github.com/bitcoin/bitcoin",
-      "description": "Bitcoin Core integration/staging tree",
-      "stars": 91096,
-      "forks": 39543,
-      "stars_today": 49,
-      "language": "C++",
+      "rank": 3,
+      "name": "context-mode",
+      "owner": "mksglu",
+      "url": "https://github.com/mksglu/context-mode",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "stars": 35666,
+      "forks": 2448,
+      "stars_today": 438,
+      "language": "JavaScript",
       "topics": [],
       "summary": {
         "what": "开发了一个功能完善的开源工具或框架，解决特定领域的技术问题。",
         "purpose": "为开发者社区提供开箱即用的解决方案，减少重复造轮子。",
         "scene": "通用软件开发、技术原型验证、生产环境部署。"
       },
-      "appear_days": 4
+      "appear_days": 3
     },
     {
       "rank": 8,
-      "name": "infisical",
-      "owner": "Infisical",
-      "url": "https://github.com/Infisical/infisical",
-      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
-      "stars": 31463,
-      "forks": 2582,
-      "stars_today": 66,
+      "name": "gpui",
+      "owner": "zed-industries",
+      "url": "https://github.com/zed-industries/gpui",
+      "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+      "stars": 4043,
+      "forks": 99,
+      "stars_today": 918,
+      "language": "Rust",
+      "topics": [],
+      "summary": {
+        "what": "开发了一个功能完善的开源工具或框架，解决特定领域的技术问题。",
+        "purpose": "为开发者社区提供开箱即用的解决方案，减少重复造轮子。",
+        "scene": "通用软件开发、技术原型验证、生产环境部署。"
+      },
+      "appear_days": 3
+    },
+    {
+      "rank": 1,
+      "name": "LangBot",
+      "owner": "langbot-app",
+      "url": "https://github.com/langbot-app/LangBot",
+      "description": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "stars": 21151,
+      "forks": 1984,
+      "stars_today": 845,
+      "language": "Python",
+      "topics": [],
+      "summary": {
+        "what": "开发了一个功能完善的开源工具或框架，解决特定领域的技术问题。",
+        "purpose": "为开发者社区提供开箱即用的解决方案，减少重复造轮子。",
+        "scene": "通用软件开发、技术原型验证、生产环境部署。"
+      },
+      "appear_days": 3
+    },
+    {
+      "rank": 9,
+      "name": "worldmonitor",
+      "owner": "koala73",
+      "url": "https://github.com/koala73/worldmonitor",
+      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "stars": 91997,
+      "forks": 14410,
+      "stars_today": 104,
       "language": "TypeScript",
       "topics": [],
       "summary": {
@@ -134,7 +152,7 @@
         "purpose": "为开发者社区提供开箱即用的解决方案，减少重复造轮子。",
         "scene": "通用软件开发、技术原型验证、生产环境部署。"
       },
-      "appear_days": 4
+      "appear_days": 3
     },
     {
       "rank": 7,
@@ -173,32 +191,14 @@
       "appear_days": 3
     },
     {
-      "rank": 5,
-      "name": "basalt",
-      "owner": "jesdga95",
-      "url": "https://github.com/jesdga95/basalt",
-      "description": "Local inference engine optimized for NVIDIA Blackwell",
-      "stars": 3567,
-      "forks": 661,
-      "stars_today": 304,
-      "language": "C++",
-      "topics": [],
-      "summary": {
-        "what": "开发了一个功能完善的开源工具或框架，解决特定领域的技术问题。",
-        "purpose": "为开发者社区提供开箱即用的解决方案，减少重复造轮子。",
-        "scene": "通用软件开发、技术原型验证、生产环境部署。"
-      },
-      "appear_days": 3
-    },
-    {
-      "rank": 4,
-      "name": "openworker",
-      "owner": "andrewyng",
-      "url": "https://github.com/andrewyng/openworker",
-      "description": "",
-      "stars": 20505,
-      "forks": 2964,
-      "stars_today": 297,
+      "rank": 12,
+      "name": "Decepticon",
+      "owner": "BitterSecurity",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "stars": 7978,
+      "forks": 1606,
+      "stars_today": 73,
       "language": "Python",
       "topics": [],
       "summary": {
@@ -211,7 +211,7 @@
   ],
   "insights": {
     "hot_direction": "本周共追踪 10 个热门项目，持续关注开源生态动态。",
-    "language_trend": "主要语言：Python、TypeScript、C++。",
-    "notable_projects": "ChromeDevTools/chrome-devtools-mcp、thesysdev/openui、BitterSecurity/Decepticon"
+    "language_trend": "主要语言：Python、TypeScript、JavaScript。",
+    "notable_projects": "ChromeDevTools/chrome-devtools-mcp、thesysdev/openui、unslothai/unsloth"
   }
 }
