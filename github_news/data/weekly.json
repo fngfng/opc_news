@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-13T11:23:51.911561",
-  "week_range": "2026-12-07 ~ 2026-12-13",
+  "generated_at": "2026-12-14T12:08:16.315427",
+  "week_range": "2026-12-08 ~ 2026-12-14",
   "days_collected": 7,
-  "total_projects": 55,
-  "total_stars_today": 64127,
+  "total_projects": 61,
+  "total_stars_today": 67130,
   "top_languages": [
     [
       "Python",
-      29
+      27
     ],
     [
       "TypeScript",
-      21
+      20
     ],
     [
       "JavaScript",
-      15
+      16
     ],
     [
       "Go",
-      11
+      12
     ],
     [
       "Rust",
-      8
+      10
     ]
   ],
   "trending_topics": [],
@@ -38,6 +38,24 @@
       "forks": 2448,
       "stars_today": 438,
       "language": "JavaScript",
+      "topics": [],
+      "summary": {
+        "what": "开发了一个功能完善的开源工具或框架，解决特定领域的技术问题。",
+        "purpose": "为开发者社区提供开箱即用的解决方案，减少重复造轮子。",
+        "scene": "通用软件开发、技术原型验证、生产环境部署。"
+      },
+      "appear_days": 5
+    },
+    {
+      "rank": 5,
+      "name": "hermes-agent",
+      "owner": "NousResearch",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "stars": 269896,
+      "forks": 61626,
+      "stars_today": 376,
+      "language": "Python",
       "topics": [],
       "summary": {
         "what": "开发了一个功能完善的开源工具或框架，解决特定领域的技术问题。",
@@ -63,6 +81,24 @@
         "scene": "通用软件开发、技术原型验证、生产环境部署。"
       },
       "appear_days": 4
+    },
+    {
+      "rank": 12,
+      "name": "Hentai-Park",
+      "owner": "twobirdsfly",
+      "url": "https://github.com/twobirdsfly/Hentai-Park",
+      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "stars": 9141,
+      "forks": 953,
+      "stars_today": 1638,
+      "language": "TypeScript",
+      "topics": [],
+      "summary": {
+        "what": "开发了一个功能完善的开源工具或框架，解决特定领域的技术问题。",
+        "purpose": "为开发者社区提供开箱即用的解决方案，减少重复造轮子。",
+        "scene": "通用软件开发、技术原型验证、生产环境部署。"
+      },
+      "appear_days": 3
     },
     {
       "rank": 10,
@@ -92,24 +128,6 @@
       "forks": 5812,
       "stars_today": 453,
       "language": "JavaScript",
-      "topics": [],
-      "summary": {
-        "what": "开发了一个功能完善的开源工具或框架，解决特定领域的技术问题。",
-        "purpose": "为开发者社区提供开箱即用的解决方案，减少重复造轮子。",
-        "scene": "通用软件开发、技术原型验证、生产环境部署。"
-      },
-      "appear_days": 3
-    },
-    {
-      "rank": 5,
-      "name": "hermes-agent",
-      "owner": "NousResearch",
-      "url": "https://github.com/NousResearch/hermes-agent",
-      "description": "The agent that grows with you",
-      "stars": 269896,
-      "forks": 61626,
-      "stars_today": 376,
-      "language": "Python",
       "topics": [],
       "summary": {
         "what": "开发了一个功能完善的开源工具或框架，解决特定领域的技术问题。",
@@ -173,45 +191,27 @@
       "appear_days": 3
     },
     {
-      "rank": 7,
-      "name": "chrome-devtools-mcp",
-      "owner": "ChromeDevTools",
-      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-      "description": "Chrome DevTools for coding agents",
-      "stars": 61448,
-      "forks": 5127,
-      "stars_today": 405,
-      "language": "TypeScript",
+      "rank": 12,
+      "name": "libredesk",
+      "owner": "abhinavxd",
+      "url": "https://github.com/abhinavxd/libredesk",
+      "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+      "stars": 3811,
+      "forks": 413,
+      "stars_today": 169,
+      "language": "Go",
       "topics": [],
       "summary": {
         "what": "开发了一个功能完善的开源工具或框架，解决特定领域的技术问题。",
         "purpose": "为开发者社区提供开箱即用的解决方案，减少重复造轮子。",
         "scene": "通用软件开发、技术原型验证、生产环境部署。"
       },
-      "appear_days": 3
-    },
-    {
-      "rank": 8,
-      "name": "icm-architect",
-      "owner": "RinDig",
-      "url": "https://github.com/RinDig/icm-architect",
-      "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
-      "stars": 7583,
-      "forks": 675,
-      "stars_today": 2723,
-      "language": "Python",
-      "topics": [],
-      "summary": {
-        "what": "开发了一个功能完善的开源工具或框架，解决特定领域的技术问题。",
-        "purpose": "为开发者社区提供开箱即用的解决方案，减少重复造轮子。",
-        "scene": "通用软件开发、技术原型验证、生产环境部署。"
-      },
-      "appear_days": 3
+      "appear_days": 2
     }
   ],
   "insights": {
     "hot_direction": "本周共追踪 10 个热门项目，持续关注开源生态动态。",
     "language_trend": "主要语言：Python、TypeScript、JavaScript。",
-    "notable_projects": "mksglu/context-mode、koala73/worldmonitor、DietrichGebert/ponytail"
+    "notable_projects": "mksglu/context-mode、NousResearch/hermes-agent、koala73/worldmonitor"
   }
 }
