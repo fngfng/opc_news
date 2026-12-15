@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-14T12:08:16.315427",
-  "week_range": "2026-12-08 ~ 2026-12-14",
+  "generated_at": "2026-12-15T18:01:37.150171",
+  "week_range": "2026-12-09 ~ 2026-12-15",
   "days_collected": 7,
-  "total_projects": 61,
-  "total_stars_today": 67130,
+  "total_projects": 57,
+  "total_stars_today": 66804,
   "top_languages": [
     [
       "Python",
-      27
+      26
     ],
     [
       "TypeScript",
-      20
+      19
     ],
     [
       "JavaScript",
@@ -19,7 +19,7 @@
     ],
     [
       "Go",
-      12
+      11
     ],
     [
       "Rust",
@@ -44,7 +44,7 @@
         "purpose": "为开发者社区提供开箱即用的解决方案，减少重复造轮子。",
         "scene": "通用软件开发、技术原型验证、生产环境部署。"
       },
-      "appear_days": 5
+      "appear_days": 6
     },
     {
       "rank": 5,
@@ -56,6 +56,24 @@
       "forks": 61626,
       "stars_today": 376,
       "language": "Python",
+      "topics": [],
+      "summary": {
+        "what": "开发了一个功能完善的开源工具或框架，解决特定领域的技术问题。",
+        "purpose": "为开发者社区提供开箱即用的解决方案，减少重复造轮子。",
+        "scene": "通用软件开发、技术原型验证、生产环境部署。"
+      },
+      "appear_days": 5
+    },
+    {
+      "rank": 12,
+      "name": "Hentai-Park",
+      "owner": "twobirdsfly",
+      "url": "https://github.com/twobirdsfly/Hentai-Park",
+      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "stars": 9141,
+      "forks": 953,
+      "stars_today": 1638,
+      "language": "TypeScript",
       "topics": [],
       "summary": {
         "what": "开发了一个功能完善的开源工具或框架，解决特定领域的技术问题。",
@@ -81,24 +99,6 @@
         "scene": "通用软件开发、技术原型验证、生产环境部署。"
       },
       "appear_days": 4
-    },
-    {
-      "rank": 12,
-      "name": "Hentai-Park",
-      "owner": "twobirdsfly",
-      "url": "https://github.com/twobirdsfly/Hentai-Park",
-      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
-      "stars": 9141,
-      "forks": 953,
-      "stars_today": 1638,
-      "language": "TypeScript",
-      "topics": [],
-      "summary": {
-        "what": "开发了一个功能完善的开源工具或框架，解决特定领域的技术问题。",
-        "purpose": "为开发者社区提供开箱即用的解决方案，减少重复造轮子。",
-        "scene": "通用软件开发、技术原型验证、生产环境部署。"
-      },
-      "appear_days": 3
     },
     {
       "rank": 10,
@@ -173,33 +173,33 @@
       "appear_days": 3
     },
     {
-      "rank": 7,
-      "name": "magnitude",
-      "owner": "magnitudedev",
-      "url": "https://github.com/magnitudedev/magnitude",
-      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-      "stars": 12277,
-      "forks": 1012,
-      "stars_today": 1026,
-      "language": "Rust",
+      "rank": 12,
+      "name": "Decepticon",
+      "owner": "BitterSecurity",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "stars": 9417,
+      "forks": 1855,
+      "stars_today": 714,
+      "language": "Python",
       "topics": [],
       "summary": {
         "what": "开发了一个功能完善的开源工具或框架，解决特定领域的技术问题。",
         "purpose": "为开发者社区提供开箱即用的解决方案，减少重复造轮子。",
         "scene": "通用软件开发、技术原型验证、生产环境部署。"
       },
-      "appear_days": 3
+      "appear_days": 2
     },
     {
-      "rank": 12,
-      "name": "libredesk",
-      "owner": "abhinavxd",
-      "url": "https://github.com/abhinavxd/libredesk",
-      "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
-      "stars": 3811,
-      "forks": 413,
-      "stars_today": 169,
-      "language": "Go",
+      "rank": 1,
+      "name": "hyperframes",
+      "owner": "heygen-com",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "stars": 102638,
+      "forks": 9739,
+      "stars_today": 2731,
+      "language": "TypeScript",
       "topics": [],
       "summary": {
         "what": "开发了一个功能完善的开源工具或框架，解决特定领域的技术问题。",
@@ -212,6 +212,6 @@
   "insights": {
     "hot_direction": "本周共追踪 10 个热门项目，持续关注开源生态动态。",
     "language_trend": "主要语言：Python、TypeScript、JavaScript。",
-    "notable_projects": "mksglu/context-mode、NousResearch/hermes-agent、koala73/worldmonitor"
+    "notable_projects": "mksglu/context-mode、NousResearch/hermes-agent、twobirdsfly/Hentai-Park"
   }
 }
