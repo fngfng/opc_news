@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-20T03:25:01.168577",
-  "date": "2026-12-20",
+  "generated_at": "2026-12-21T03:44:41.730867",
+  "date": "2026-12-21",
   "period": "daily",
   "daily_summary": "",
   "repos": [
@@ -10,9 +10,9 @@
       "owner": "google",
       "url": "https://github.com/google/GNM",
       "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
-      "stars": 3058,
-      "forks": 290,
-      "stars_today": 351,
+      "stars": 4533,
+      "forks": 404,
+      "stars_today": 1240,
       "language": "Python",
       "topics": [],
       "summary": {
@@ -23,47 +23,13 @@
     },
     {
       "rank": 2,
-      "name": "cinetic",
-      "owner": "Leonxlnx",
-      "url": "https://github.com/Leonxlnx/cinetic",
-      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
-      "stars": 5450,
-      "forks": 350,
-      "stars_today": 1319,
-      "language": "TypeScript",
-      "topics": [],
-      "summary": {
-        "what": "开发了一个功能完善的开源工具或框架，解决特定领域的技术问题。",
-        "purpose": "为开发者社区提供开箱即用的解决方案，减少重复造轮子。",
-        "scene": "通用软件开发、技术原型验证、生产环境部署。"
-      }
-    },
-    {
-      "rank": 3,
-      "name": "agentic-awesome-skills",
-      "owner": "sickn33",
-      "url": "https://github.com/sickn33/agentic-awesome-skills",
-      "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-      "stars": 52216,
-      "forks": 7600,
-      "stars_today": 91,
-      "language": "Python",
-      "topics": [],
-      "summary": {
-        "what": "开发了一个功能完善的开源工具或框架，解决特定领域的技术问题。",
-        "purpose": "为开发者社区提供开箱即用的解决方案，减少重复造轮子。",
-        "scene": "通用软件开发、技术原型验证、生产环境部署。"
-      }
-    },
-    {
-      "rank": 4,
       "name": "knolo-core",
       "owner": "HiveForensics-AI",
       "url": "https://github.com/HiveForensics-AI/knolo-core",
       "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
-      "stars": 495,
-      "forks": 275,
-      "stars_today": 21,
+      "stars": 901,
+      "forks": 334,
+      "stars_today": 327,
       "language": "JavaScript",
       "topics": [],
       "summary": {
@@ -73,48 +39,48 @@
       }
     },
     {
+      "rank": 3,
+      "name": "cinetic",
+      "owner": "Leonxlnx",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "stars": 7190,
+      "forks": 469,
+      "stars_today": 1369,
+      "language": "TypeScript",
+      "topics": [],
+      "summary": {
+        "what": "开发了一个功能完善的开源工具或框架，解决特定领域的技术问题。",
+        "purpose": "为开发者社区提供开箱即用的解决方案，减少重复造轮子。",
+        "scene": "通用软件开发、技术原型验证、生产环境部署。"
+      }
+    },
+    {
+      "rank": 4,
+      "name": "ag-ui",
+      "owner": "ag-ui-protocol",
+      "url": "https://github.com/ag-ui-protocol/ag-ui",
+      "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
+      "stars": 23436,
+      "forks": 2068,
+      "stars_today": 57,
+      "language": "TypeScript",
+      "topics": [],
+      "summary": {
+        "what": "开发了一个功能完善的开源工具或框架，解决特定领域的技术问题。",
+        "purpose": "为开发者社区提供开箱即用的解决方案，减少重复造轮子。",
+        "scene": "通用软件开发、技术原型验证、生产环境部署。"
+      }
+    },
+    {
       "rank": 5,
-      "name": "skills",
-      "owner": "mattpocock",
-      "url": "https://github.com/mattpocock/skills",
-      "description": "Skills for Real Engineers. Straight from my .agents directory.",
-      "stars": 353140,
-      "forks": 29933,
-      "stars_today": 1170,
-      "language": "Shell",
-      "topics": [],
-      "summary": {
-        "what": "开发了一个功能完善的开源工具或框架，解决特定领域的技术问题。",
-        "purpose": "为开发者社区提供开箱即用的解决方案，减少重复造轮子。",
-        "scene": "通用软件开发、技术原型验证、生产环境部署。"
-      }
-    },
-    {
-      "rank": 6,
-      "name": "openpilot",
-      "owner": "commaai",
-      "url": "https://github.com/commaai/openpilot",
-      "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
-      "stars": 66236,
-      "forks": 11642,
-      "stars_today": 382,
-      "language": "Python",
-      "topics": [],
-      "summary": {
-        "what": "开发了一个功能完善的开源工具或框架，解决特定领域的技术问题。",
-        "purpose": "为开发者社区提供开箱即用的解决方案，减少重复造轮子。",
-        "scene": "通用软件开发、技术原型验证、生产环境部署。"
-      }
-    },
-    {
-      "rank": 7,
-      "name": "anarlog",
-      "owner": "fastrepl",
-      "url": "https://github.com/fastrepl/anarlog",
-      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-      "stars": 11143,
-      "forks": 907,
-      "stars_today": 595,
+      "name": "jcode",
+      "owner": "1jehuang",
+      "url": "https://github.com/1jehuang/jcode",
+      "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+      "stars": 23137,
+      "forks": 2734,
+      "stars_today": 180,
       "language": "Rust",
       "topics": [],
       "summary": {
@@ -124,14 +90,48 @@
       }
     },
     {
+      "rank": 6,
+      "name": "ds4",
+      "owner": "antirez",
+      "url": "https://github.com/antirez/ds4",
+      "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
+      "stars": 25095,
+      "forks": 2461,
+      "stars_today": 202,
+      "language": "C",
+      "topics": [],
+      "summary": {
+        "what": "开发了一个功能完善的开源工具或框架，解决特定领域的技术问题。",
+        "purpose": "为开发者社区提供开箱即用的解决方案，减少重复造轮子。",
+        "scene": "通用软件开发、技术原型验证、生产环境部署。"
+      }
+    },
+    {
+      "rank": 7,
+      "name": "agentic-awesome-skills",
+      "owner": "sickn33",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "stars": 52911,
+      "forks": 7650,
+      "stars_today": 613,
+      "language": "Python",
+      "topics": [],
+      "summary": {
+        "what": "开发了一个功能完善的开源工具或框架，解决特定领域的技术问题。",
+        "purpose": "为开发者社区提供开箱即用的解决方案，减少重复造轮子。",
+        "scene": "通用软件开发、技术原型验证、生产环境部署。"
+      }
+    },
+    {
       "rank": 8,
-      "name": "physicsnemo",
-      "owner": "NVIDIA",
-      "url": "https://github.com/NVIDIA/physicsnemo",
-      "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
-      "stars": 4154,
-      "forks": 909,
-      "stars_today": 304,
+      "name": "harness2",
+      "owner": "google-research",
+      "url": "https://github.com/google-research/harness2",
+      "description": "",
+      "stars": 31071,
+      "forks": 3088,
+      "stars_today": 352,
       "language": "Python",
       "topics": [],
       "summary": {
@@ -142,30 +142,13 @@
     },
     {
       "rank": 9,
-      "name": "ds4",
-      "owner": "antirez",
-      "url": "https://github.com/antirez/ds4",
-      "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
-      "stars": 24887,
-      "forks": 2448,
-      "stars_today": 77,
-      "language": "C",
-      "topics": [],
-      "summary": {
-        "what": "开发了一个功能完善的开源工具或框架，解决特定领域的技术问题。",
-        "purpose": "为开发者社区提供开箱即用的解决方案，减少重复造轮子。",
-        "scene": "通用软件开发、技术原型验证、生产环境部署。"
-      }
-    },
-    {
-      "rank": 10,
-      "name": "hexstrike-ai",
-      "owner": "0x4m4",
-      "url": "https://github.com/0x4m4/hexstrike-ai",
-      "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
-      "stars": 15809,
-      "forks": 3280,
-      "stars_today": 299,
+      "name": "Claude-Red",
+      "owner": "SnailSploit",
+      "url": "https://github.com/SnailSploit/Claude-Red",
+      "description": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
+      "stars": 13052,
+      "forks": 1849,
+      "stars_today": 188,
       "language": "Python",
       "topics": [],
       "summary": {
@@ -175,15 +158,32 @@
       }
     },
     {
+      "rank": 10,
+      "name": "anarlog",
+      "owner": "fastrepl",
+      "url": "https://github.com/fastrepl/anarlog",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "stars": 11903,
+      "forks": 942,
+      "stars_today": 533,
+      "language": "Rust",
+      "topics": [],
+      "summary": {
+        "what": "开发了一个功能完善的开源工具或框架，解决特定领域的技术问题。",
+        "purpose": "为开发者社区提供开箱即用的解决方案，减少重复造轮子。",
+        "scene": "通用软件开发、技术原型验证、生产环境部署。"
+      }
+    },
+    {
       "rank": 11,
-      "name": "openhaystack",
-      "owner": "seemoo-lab",
-      "url": "https://github.com/seemoo-lab/openhaystack",
-      "description": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
-      "stars": 14995,
-      "forks": 755,
-      "stars_today": 128,
-      "language": "Swift",
+      "name": "immich",
+      "owner": "immich-app",
+      "url": "https://github.com/immich-app/immich",
+      "description": "High performance self-hosted photo and video management solution.",
+      "stars": 123076,
+      "forks": 7986,
+      "stars_today": 682,
+      "language": "TypeScript",
       "topics": [],
       "summary": {
         "what": "开发了一个功能完善的开源工具或框架，解决特定领域的技术问题。",
@@ -193,13 +193,13 @@
     },
     {
       "rank": 12,
-      "name": "immich",
-      "owner": "immich-app",
-      "url": "https://github.com/immich-app/immich",
-      "description": "High performance self-hosted photo and video management solution.",
-      "stars": 122377,
-      "forks": 7958,
-      "stars_today": 165,
+      "name": "OpenHack",
+      "owner": "openhackai",
+      "url": "https://github.com/openhackai/OpenHack",
+      "description": "The #1 Open Source Pentest Harness",
+      "stars": 3099,
+      "forks": 555,
+      "stars_today": 511,
       "language": "TypeScript",
       "topics": [],
       "summary": {
@@ -210,30 +210,13 @@
     },
     {
       "rank": 13,
-      "name": "gemini-skills",
-      "owner": "google-gemini",
-      "url": "https://github.com/google-gemini/gemini-skills",
-      "description": "Skills for the Gemini API, SDK and model/agent interactions",
-      "stars": 7150,
-      "forks": 721,
-      "stars_today": 464,
-      "language": "Python",
-      "topics": [],
-      "summary": {
-        "what": "开发了一个功能完善的开源工具或框架，解决特定领域的技术问题。",
-        "purpose": "为开发者社区提供开箱即用的解决方案，减少重复造轮子。",
-        "scene": "通用软件开发、技术原型验证、生产环境部署。"
-      }
-    },
-    {
-      "rank": 14,
-      "name": "Vibe-Trading",
-      "owner": "HKUDS",
-      "url": "https://github.com/HKUDS/Vibe-Trading",
-      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
-      "stars": 40776,
-      "forks": 6578,
-      "stars_today": 78,
+      "name": "VoiceStudio",
+      "owner": "debpalash",
+      "url": "https://github.com/debpalash/VoiceStudio",
+      "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+      "stars": 131720,
+      "forks": 14828,
+      "stars_today": 659,
       "language": "Python",
       "topics": [],
       "summary": {
