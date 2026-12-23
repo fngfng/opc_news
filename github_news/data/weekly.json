@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-22T05:19:04.748746",
-  "week_range": "2026-12-16 ~ 2026-12-22",
+  "generated_at": "2026-12-23T04:35:13.967099",
+  "week_range": "2026-12-17 ~ 2026-12-23",
   "days_collected": 7,
-  "total_projects": 45,
-  "total_stars_today": 62101,
+  "total_projects": 50,
+  "total_stars_today": 64607,
   "top_languages": [
     [
       "Python",
-      32
+      38
     ],
     [
       "TypeScript",
-      12
+      14
     ],
     [
       "Rust",
@@ -19,25 +19,25 @@
     ],
     [
       "JavaScript",
-      9
+      8
     ],
     [
-      "Shell",
-      8
+      "Go",
+      7
     ]
   ],
   "trending_topics": [],
   "top_picks": [
     {
-      "rank": 9,
-      "name": "skills",
-      "owner": "mattpocock",
-      "url": "https://github.com/mattpocock/skills",
-      "description": "Skills for Real Engineers. Straight from my .agents directory.",
-      "stars": 348911,
-      "forks": 29638,
-      "stars_today": 953,
-      "language": "Shell",
+      "rank": 10,
+      "name": "anarlog",
+      "owner": "fastrepl",
+      "url": "https://github.com/fastrepl/anarlog",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "stars": 10621,
+      "forks": 886,
+      "stars_today": 24,
+      "language": "Rust",
       "topics": [],
       "summary": {
         "what": "开发了一个功能完善的开源工具或框架，解决特定领域的技术问题。",
@@ -62,36 +62,18 @@
         "purpose": "为开发者社区提供开箱即用的解决方案，减少重复造轮子。",
         "scene": "通用软件开发、技术原型验证、生产环境部署。"
       },
-      "appear_days": 4
+      "appear_days": 5
     },
     {
-      "rank": 10,
-      "name": "anarlog",
-      "owner": "fastrepl",
-      "url": "https://github.com/fastrepl/anarlog",
-      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-      "stars": 10621,
-      "forks": 886,
-      "stars_today": 24,
-      "language": "Rust",
-      "topics": [],
-      "summary": {
-        "what": "开发了一个功能完善的开源工具或框架，解决特定领域的技术问题。",
-        "purpose": "为开发者社区提供开箱即用的解决方案，减少重复造轮子。",
-        "scene": "通用软件开发、技术原型验证、生产环境部署。"
-      },
-      "appear_days": 4
-    },
-    {
-      "rank": 11,
-      "name": "plugins",
-      "owner": "openai",
-      "url": "https://github.com/openai/plugins",
-      "description": "OpenAI Plugins",
-      "stars": 9453,
-      "forks": 1218,
-      "stars_today": 106,
-      "language": "JavaScript",
+      "rank": 1,
+      "name": "GNM",
+      "owner": "google",
+      "url": "https://github.com/google/GNM",
+      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "stars": 3058,
+      "forks": 290,
+      "stars_today": 351,
+      "language": "Python",
       "topics": [],
       "summary": {
         "what": "开发了一个功能完善的开源工具或框架，解决特定领域的技术问题。",
@@ -116,18 +98,72 @@
         "purpose": "为开发者社区提供开箱即用的解决方案，减少重复造轮子。",
         "scene": "通用软件开发、技术原型验证、生产环境部署。"
       },
+      "appear_days": 4
+    },
+    {
+      "rank": 5,
+      "name": "skills",
+      "owner": "mattpocock",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "stars": 349845,
+      "forks": 29670,
+      "stars_today": 1313,
+      "language": "Shell",
+      "topics": [],
+      "summary": {
+        "what": "开发了一个功能完善的开源工具或框架，解决特定领域的技术问题。",
+        "purpose": "为开发者社区提供开箱即用的解决方案，减少重复造轮子。",
+        "scene": "通用软件开发、技术原型验证、生产环境部署。"
+      },
+      "appear_days": 4
+    },
+    {
+      "rank": 14,
+      "name": "Vibe-Trading",
+      "owner": "HKUDS",
+      "url": "https://github.com/HKUDS/Vibe-Trading",
+      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "stars": 40776,
+      "forks": 6578,
+      "stars_today": 78,
+      "language": "Python",
+      "topics": [],
+      "summary": {
+        "what": "开发了一个功能完善的开源工具或框架，解决特定领域的技术问题。",
+        "purpose": "为开发者社区提供开箱即用的解决方案，减少重复造轮子。",
+        "scene": "通用软件开发、技术原型验证、生产环境部署。"
+      },
       "appear_days": 3
     },
     {
-      "rank": 1,
-      "name": "GNM",
-      "owner": "google",
-      "url": "https://github.com/google/GNM",
-      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
-      "stars": 3058,
-      "forks": 290,
-      "stars_today": 351,
-      "language": "Python",
+      "rank": 12,
+      "name": "OpenHack",
+      "owner": "openhackai",
+      "url": "https://github.com/openhackai/OpenHack",
+      "description": "The #1 Open Source Pentest Harness",
+      "stars": 3099,
+      "forks": 555,
+      "stars_today": 511,
+      "language": "TypeScript",
+      "topics": [],
+      "summary": {
+        "what": "开发了一个功能完善的开源工具或框架，解决特定领域的技术问题。",
+        "purpose": "为开发者社区提供开箱即用的解决方案，减少重复造轮子。",
+        "scene": "通用软件开发、技术原型验证、生产环境部署。"
+      },
+      "appear_days": 3
+    },
+    {
+      "rank": 5,
+      "name": "jcode",
+      "owner": "1jehuang",
+      "url": "https://github.com/1jehuang/jcode",
+      "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+      "stars": 23137,
+      "forks": 2734,
+      "stars_today": 180,
+      "language": "Rust",
       "topics": [],
       "summary": {
         "what": "开发了一个功能完善的开源工具或框架，解决特定领域的技术问题。",
@@ -171,47 +207,11 @@
         "scene": "通用软件开发、技术原型验证、生产环境部署。"
       },
       "appear_days": 3
-    },
-    {
-      "rank": 4,
-      "name": "gemini-skills",
-      "owner": "google-gemini",
-      "url": "https://github.com/google-gemini/gemini-skills",
-      "description": "Skills for the Gemini API, SDK and model/agent interactions",
-      "stars": 6086,
-      "forks": 648,
-      "stars_today": 265,
-      "language": "Python",
-      "topics": [],
-      "summary": {
-        "what": "开发了一个功能完善的开源工具或框架，解决特定领域的技术问题。",
-        "purpose": "为开发者社区提供开箱即用的解决方案，减少重复造轮子。",
-        "scene": "通用软件开发、技术原型验证、生产环境部署。"
-      },
-      "appear_days": 3
-    },
-    {
-      "rank": 4,
-      "name": "claude-code-best-practice",
-      "owner": "shanraisshan",
-      "url": "https://github.com/shanraisshan/claude-code-best-practice",
-      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
-      "stars": 71531,
-      "forks": 7037,
-      "stars_today": 753,
-      "language": "HTML",
-      "topics": [],
-      "summary": {
-        "what": "开发了一个功能完善的开源工具或框架，解决特定领域的技术问题。",
-        "purpose": "为开发者社区提供开箱即用的解决方案，减少重复造轮子。",
-        "scene": "通用软件开发、技术原型验证、生产环境部署。"
-      },
-      "appear_days": 3
     }
   ],
   "insights": {
     "hot_direction": "本周共追踪 10 个热门项目，持续关注开源生态动态。",
     "language_trend": "主要语言：Python、TypeScript、Rust。",
-    "notable_projects": "mattpocock/skills、Leonxlnx/cinetic、fastrepl/anarlog"
+    "notable_projects": "fastrepl/anarlog、Leonxlnx/cinetic、google/GNM"
   }
 }
